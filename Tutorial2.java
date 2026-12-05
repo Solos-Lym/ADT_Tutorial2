@@ -21,7 +21,7 @@ public class Tutorial2{
         int count = 0;
 
         // Reading Files 
-        File data = new File("data.csv");
+        File data = new File(args[0]);
         Scanner in = new Scanner(data);
         
         // Seperate data in files to line and token 
