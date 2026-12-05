@@ -22,7 +22,7 @@ The program Tutorial 2 aims to
 ### 🗂️ Tutorial2 Folder
 The assignment is in a folder named "Tutorial 2" which contain multiple files are
 - [ ] #SourceCode:  Tutorial2.java 
-- [ ] #File : data.csv 
+- [ ] #File : data.csv (example of *filename*)
 - [ ] #Readme : README.Tutorial2.md  
 
 This ==🔵**files must be in the same folder**== or directory in order to compile and run the program. 
@@ -39,14 +39,17 @@ javac Tutorial2.java
 ```
 
 ## 🖥️ How to run the source code 
-After compile the source code, you can run the compiled code using following code. 
+After compile the source code, you can run the compiled code. Following code is an example to run a file name *data.csv*
+
+For *filename* argument, you need to type your #File that want to create 
 
 ``` bash
 # To run java code in Terminal 
 
-java Tutorial2
+java Tutorial2 data.csv
 
 ```
+
 
 ## 📝 Example of output 
 
@@ -94,5 +97,5 @@ Please re-enter decimal numbers (press Enter to finish): 1
 Search for (press Enter to finish):
 ```
 
-#### ✉️ Contact 
+#### Contact 
 #E-mail : 690755911@cmu.ac.th 
